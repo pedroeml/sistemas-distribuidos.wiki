@@ -6,4 +6,6 @@
 
 Por conta da propriedade EC3 "Eventual Leadership" que garante que para todo processo correto eventualmente irá convergir para um único líder. Enquanto ainda não convergir, a decisão precisará da maioria de processos apoiando um líder e quaisquer 2 líderes precisarão de apoio de algum processo na intersecção.
 
-**3.** O módulo lider driven consensus não tem comunicação remota. Ele utiliza os módulos inferiores. Como o protocolo garante que < uc, Decide | v >, no último evento deste algoritmo, faz decisão uniforme?
+**3.** O módulo lider driven consensus não tem comunicação remota. Ele utiliza os módulos inferiores. Como o protocolo garante que `<uc, Decide | v>`, no último evento deste algoritmo, faz decisão uniforme?
+
+Caso um processo ainda não tenha decidido, este pode vir à falhar sem ter decidido previamente ou ele pode vir à decidir junto de uma maioria. Mesmo que um processo que decida falhe, o valor irá estar em uma decisão de em uma época futura junto de uma maioria de processos.
